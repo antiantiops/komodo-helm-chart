@@ -1,7 +1,7 @@
 apiVersion: v2
 name: komodo
 description: Komodo Core with MongoDB
-version: 0.1.35
+version: 0.1.36
 appVersion: "null"
 type: application
 keywords:
